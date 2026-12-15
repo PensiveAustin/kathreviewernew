@@ -1,7 +1,7 @@
 /* Final exam schedule: [time, course code, room, subject id if it has a reviewer] */
 const EXAMS=[
 [["08:00 - 09:15","PURCOM","201B","purcom"],["09:30 - 10:45","EUTH1","201B","euth"]],
-[["09:30 - 10:45","COPRO1","201B"],["11:00 - 12:15","WORLD","201B"]],
+[["09:30 - 10:45","COPRO1","201B","copro"],["11:00 - 12:15","WORLD","201B"]],
 [["08:00 - 09:15","SELF","201B"]],
 [["08:00 - 09:15","WORLD","201B"]]];
 {const box=document.getElementById('exams');
