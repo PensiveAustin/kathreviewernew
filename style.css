@@ -75,6 +75,8 @@ p{margin:0}
 .sj.comprog .badge{background:var(--yel);color:var(--yel-ink)}
 .sj.intech{background:#C2410C;color:#fff}
 .sj.intech .badge{background:var(--yel);color:var(--yel-ink)}
+.sj.computing{background:#BE185D;color:#fff}
+.sj.computing .badge{background:var(--yel);color:var(--yel-ink)}
 .sj:nth-child(3):last-child{grid-column:1/-1;min-height:220px}
 .sj:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--sh)}
 .sj:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--sh)}
