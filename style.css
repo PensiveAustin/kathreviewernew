@@ -71,8 +71,8 @@ p{margin:0}
 .sj.ensci{background:var(--yel);color:var(--yel-ink)}
 .sj.purcom{background:#0E8F7E;color:#fff}
 .sj.purcom .badge{background:var(--yel);color:var(--yel-ink)}
-.sj.copro{background:#BE185D;color:#fff}
-.sj.copro .badge{background:var(--yel);color:var(--yel-ink)}
+.sj.comprog{background:#1D4ED8;color:#fff}
+.sj.comprog .badge{background:var(--yel);color:var(--yel-ink)}
 .sj.intech{background:#C2410C;color:#fff}
 .sj.intech .badge{background:var(--yel);color:var(--yel-ink)}
 .sj:nth-child(3):last-child{grid-column:1/-1;min-height:220px}
@@ -228,3 +228,6 @@ textarea.txt{display:block;min-height:150px;resize:vertical;line-height:1.5}
 .xtab.on{background:var(--yel);color:var(--yel-ink)}
 .xrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;margin-bottom:10px;border:2px solid var(--bd);border-radius:10px;background:var(--card);color:var(--ink)}
 .xrow b{display:block;font-size:18px}
+
+.qt code,.opt code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:rgba(15,26,54,.1);padding:1px 6px;border-radius:5px}
+.case pre.code{margin:0;font:500 15px/1.5 ui-monospace,Consolas,monospace;white-space:pre;overflow-x:auto}
